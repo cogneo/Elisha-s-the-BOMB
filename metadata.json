@@ -1,0 +1,8 @@
+{
+  "name": "Elisha\u0027s the BOMB Website",
+  "description": "Interactive brand style guide and Concept D design system for Elisha\u0027s the BOMB: blending 1959 Twilight Zone broadcast noir, cybersecurity, sewing atelier craft, You Don\u0027t Know Jack trivia, Peluche the Siamese cat, and literature.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

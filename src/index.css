@@ -1,0 +1,257 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --text-base: 1.125rem;
+  --text-base--line-height: 1.65;
+}
+
+@font-face {
+  font-family: 'TwyliteZone';
+  src: url('/fonts/twilight-zone.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  --black-pitch: #000000;
+  --black-void: #050608;
+  --black-card: #0D0F14;
+  --bone: #F2EFE9;
+
+  --blue-primary: #3478C6;
+  --green-primary: #2A9262;
+  --red-primary: #CE3E4A;
+  --yellow-highlight: #D9A72E;
+
+  --font-display: 'TwyliteZone', 'Macondo', Georgia, 'Times New Roman', serif;
+  --font-body: 'DM Sans', system-ui, -apple-system, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, Menlo, Consolas, monospace;
+
+  /* Default All-Black Theme */
+  --bg: #050608;
+  --surface: #12151D;
+  --band-alt: #080A0E;
+  --ink: #F2EFE9;
+  --ink-soft: #B4AFA6;
+  --line: rgba(242, 239, 233, 0.14);
+  --ease-hum: cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.etb-box {
+  background-color: #12151d;
+  border-radius: 4px;
+  box-shadow: 6px 8px 18px rgba(0, 0, 0, 0.85), 2px 3px 6px rgba(0, 0, 0, 0.9);
+}
+
+.etb-box-inner {
+  background-color: #181c26;
+  border-radius: 4px;
+  box-shadow: 4px 6px 14px rgba(0, 0, 0, 0.78), 1px 2px 4px rgba(0, 0, 0, 0.85);
+}
+
+:root.light-script {
+  --bg: #F2EFE9;
+  --surface: #FFFFFF;
+  --band-alt: #E8E3D9;
+  --ink: #050608;
+  --ink-soft: #3D424D;
+  --line: rgba(5, 6, 8, 0.14);
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 76px;
+}
+
+body {
+  margin: 0;
+  background-color: var(--bg);
+  color: var(--ink);
+  font-family: var(--font-body);
+  font-size: 18px;
+  line-height: 1.65;
+  overflow-x: clip;
+  transition: background-color 0.25s var(--ease-hum), color 0.25s var(--ease-hum);
+}
+
+h1, h2, h3, h4, h5 {
+  font-family: var(--font-display);
+  text-wrap: balance;
+  letter-spacing: 0.015em;
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-body {
+  font-family: var(--font-body);
+}
+
+.font-mono-tabular {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+.dropcap::first-letter {
+  float: left;
+  font-family: var(--font-display);
+  font-size: 3.6rem;
+  line-height: 0.84;
+  color: var(--yellow-highlight);
+  padding: 0.06em 0.16em 0 0;
+}
+
+/* Concentric radar / broadcast ripple */
+@keyframes pulse-ring {
+  0% {
+    transform: scale(1);
+    opacity: 0.65;
+  }
+  100% {
+    transform: scale(2.45);
+    opacity: 0;
+  }
+}
+
+.animate-pulse-ring {
+  animation: pulse-ring 2.6s var(--ease-hum) infinite;
+}
+
+.animate-pulse-ring-delay-1 {
+  animation: pulse-ring 2.6s var(--ease-hum) 0.85s infinite;
+}
+
+.animate-pulse-ring-delay-2 {
+  animation: pulse-ring 2.6s var(--ease-hum) 1.7s infinite;
+}
+
+/* Fuse spark burst */
+@keyframes spark-wave {
+  0% {
+    transform: scale(0.6);
+    opacity: 0.95;
+  }
+  100% {
+    transform: scale(3.5);
+    opacity: 0;
+  }
+}
+
+.animate-spark-wave {
+  animation: spark-wave 1.5s var(--ease-hum) forwards;
+}
+
+/* Breathing CSO pin */
+@keyframes cso-breathe {
+  0%, 100% {
+    transform: scale(0.88);
+    opacity: 0.68;
+  }
+  50% {
+    transform: scale(1.16);
+    opacity: 1;
+  }
+}
+
+.animate-cso-breathe {
+  animation: cso-breathe 3s ease-in-out infinite;
+}
+
+/* Shooting broadcast glint */
+@keyframes glint-shoot {
+  0%, 82% {
+    opacity: 0;
+    transform: translate(0, 0) rotate(18deg);
+  }
+  86% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0;
+    transform: translate(420px, 140px) rotate(18deg);
+  }
+}
+
+.animate-glint-shoot {
+  animation: glint-shoot 7s linear infinite;
+}
+
+/* Gentle thread sway */
+@keyframes thread-sway {
+  0%, 100% {
+    transform: rotate(-3deg);
+  }
+  50% {
+    transform: rotate(3.5deg);
+  }
+}
+
+.animate-thread-sway {
+  transform-box: fill-box;
+  transform-origin: 50% 0%;
+  animation: thread-sway 5s ease-in-out infinite;
+}
+
+@keyframes spiral-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.animate-spiral-spin {
+  animation: spiral-spin 36s linear infinite;
+}
+
+@keyframes confetti-fall {
+  0% {
+    transform: translate(0, 0) rotate(0deg) scale(0.8);
+    opacity: 1;
+  }
+  100% {
+    transform: translate(var(--tx, 0px), var(--ty, 80px)) rotate(var(--rot, 240deg)) scale(1);
+    opacity: 0;
+  }
+}
+
+.animate-confetti {
+  animation: confetti-fall 1.3s var(--ease-hum) forwards;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+@media print {
+  @page {
+    size: A4;
+    margin: 14mm 12mm;
+  }
+  * {
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+  }
+  .no-print {
+    display: none !important;
+  }
+  .print-block {
+    display: block !important;
+  }
+  section.chapter-band {
+    break-before: page;
+  }
+  section.chapter-band:first-of-type {
+    break-before: auto;
+  }
+}
