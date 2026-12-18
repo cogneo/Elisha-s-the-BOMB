@@ -547,7 +547,7 @@ export const TriviaAndDefusal: React.FC<TriviaAndDefusalProps> = ({ onToast }) =
                               {isStamped ? cell.stampLabel : 'Tap to answer'}
                             </span>
                             {isStamped && (
-                              <BombEmblem className="w-5 h-6 text-[#D9A72E] shrink-0" />
+                              <BombEmblem className="w-8 h-8 shrink-0" />
                             )}
                           </div>
                         </button>

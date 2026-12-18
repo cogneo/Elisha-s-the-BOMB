@@ -174,10 +174,9 @@ export const HeroVortex: React.FC<HeroVortexProps> = ({ onToast }) => {
                   type="button"
                   onClick={handleBombTap}
                   aria-label="Tap the E-Bomb seal for a broadcast whisper"
-                  className="absolute bottom-3 right-3 p-2 etb-box-inner text-[#D9A72E] hover:bg-[#D9A72E] hover:text-[#050608] transition-colors cursor-pointer"
-                  style={{ '--bomb-knockout': '#181C26' } as React.CSSProperties}
+                  className="absolute bottom-3 right-3 p-1.5 etb-box-inner hover:bg-[#252B3B] hover:scale-105 transition-all cursor-pointer"
                 >
-                  <BombEmblem className="w-8 h-9" />
+                  <BombEmblem className="w-11 h-11" />
                 </button>
 
                 <span className="absolute bottom-3 left-3 font-mono-tabular text-sm text-[#F2EFE9] etb-box-inner px-2.5 py-1">

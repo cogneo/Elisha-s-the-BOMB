@@ -296,7 +296,7 @@ export const GovernanceAndLegal: React.FC = () => {
       <footer className="bg-[#050608] text-[#F2EFE9] py-12 px-5 sm:px-8 lg:px-12">
         <div className="max-w-[1200px] mx-auto flex flex-col sm:flex-row items-center justify-between gap-6">
           <div className="flex items-center gap-4" style={{ '--bomb-knockout': '#050608' } as React.CSSProperties}>
-            <BombEmblem className="w-10 h-12 text-[#D9A72E]" />
+            <BombEmblem className="w-14 h-14 shrink-0" />
             <div>
               <BrandWordmark className="text-[#F2EFE9]" bombHex="#D9A72E" />
               <p className="text-sm text-[#B4AFA6] mt-1">

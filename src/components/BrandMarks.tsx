@@ -5,62 +5,17 @@ interface MarkProps {
 }
 
 /**
- * Primary Bomb with Twilight-Zone Chiseled "E" Monogram Vector Mark.
- * Flared wedge serifs and asymmetric crossbar echo the 1959 title-card lettering.
+ * Primary Bomb with Spiral "e" Monogram Mark.
+ * Uses the provided black-background artwork blended seamlessly onto dark surfaces.
  */
 export const BombEmblem: React.FC<MarkProps> = ({ className = 'w-24 h-24' }) => (
-  <svg
-    viewBox="0 0 120 132"
-    fill="none"
-    xmlns="http://www.w3.org/2000/svg"
-    className={className}
+  <img
+    src="/assets/aistudio/elishasthebomb-logo_534b9a9e.jpeg"
+    alt=""
     aria-hidden="true"
-  >
-    {/* Curved braided fuse */}
-    <path
-      d="M66 32C69 20 79 13 92 14"
-      stroke="currentColor"
-      strokeWidth="4.5"
-      strokeLinecap="round"
-    />
-    {/* Dimension Yellow spark starburst + Spark Crimson core */}
-    <path
-      d="M99 5L99 23M90 14L108 14M93 8L105 20M105 8L93 20"
-      stroke="#D9A72E"
-      strokeWidth="2.8"
-      strokeLinecap="round"
-    />
-    <circle cx="99" cy="14" r="3.2" fill="#CE3E4A" />
-
-    {/* Bomb neck collar */}
-    <rect
-      x="46"
-      y="30"
-      width="28"
-      height="11"
-     
-      fill="currentColor"
-    />
-    {/* Outer spherical silhouette */}
-    <circle cx="60" cy="80" r="42" fill="currentColor" />
-
-    {/* Subtle stitch ring inside sphere */}
-    <circle
-      cx="60"
-      cy="80"
-      r="35"
-      stroke="var(--bomb-knockout, #050608)"
-      strokeOpacity="0.32"
-      strokeWidth="1.4"
-      strokeDasharray="3.5 4"
-    />
-
-    {/* Hand-cut Twilight Zone–inspired flared-wedge "E" knocked out in negative space */}
-    <path
-      d="M42 59 L77 57.5 L75.5 67.5 L69.5 65 L54.5 66 L54 75.5 L69 74.5 L69.5 81.5 L54 82.5 L54.5 92 L71 91.5 L78.5 89 L77.5 100 L42 99 L45.5 93 L45.5 65 Z"
-      fill="var(--bomb-knockout, #050608)"
-    />
-  </svg>
+    draggable={false}
+    className={`object-contain mix-blend-lighten select-none pointer-events-none ${className}`}
+  />
 );
 
 export const BrandWordmark: React.FC<{

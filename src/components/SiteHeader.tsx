@@ -22,7 +22,7 @@ export const SiteHeader: React.FC = () => {
           className="flex items-center gap-2.5 text-[var(--ink)] whitespace-nowrap shrink-0 focus-visible:outline-2 focus-visible:outline-[#D9A72E]"
           style={{ '--bomb-knockout': 'var(--bg)' } as React.CSSProperties}
         >
-          <BombEmblem className="w-7 h-8 text-[#D9A72E] shrink-0" />
+          <BombEmblem className="w-11 h-11 shrink-0" />
           <BrandWordmark compact className="text-[var(--ink)]" bombHex="#D9A72E" />
         </a>
 
